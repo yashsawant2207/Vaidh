@@ -10,17 +10,10 @@ import { SystemTab } from './components/SystemTab'
 import { SourceInspector } from './components/SourceInspector'
 import { AuditDrawer } from './components/AuditDrawer'
 import { ReplyDiffModal } from './components/ReplyDiffModal'
+import { SplashScreen, VaidhCrest } from './components/SplashScreen'
 import { exportCaseBriefMarkdown, printCaseBrief } from './utils/exportBrief'
 
 type TabId = 'documents' | 'search' | 'review' | 'minutes' | 'system'
-
-const VaidhCrest: React.FC = () => (
-  <svg viewBox="0 0 40 40" className="h-9 w-9 shrink-0 text-vaidh-crest" fill="none" aria-hidden="true">
-    <circle cx="20" cy="20" r="18" stroke="currentColor" strokeWidth="1.25" />
-    <circle cx="20" cy="20" r="14.5" stroke="currentColor" strokeWidth="0.7" strokeDasharray="1.8 1.8" />
-    <path d="M20 9v21M13 15h14M13 15l-2.6 6.2a2.9 2.9 0 0 0 5.2 0L13 15ZM27 15l-2.6 6.2a2.9 2.9 0 0 0 5.2 0L27 15ZM15.5 30h9" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
-)
 
 export default function App() {
   const [state, setState] = useState<AppState>({
@@ -39,8 +32,10 @@ export default function App() {
   const [auditTick, setAuditTick] = useState(0)
   const [diffOpen, setDiffOpen] = useState(false)
   const [shortcutsOpen, setShortcutsOpen] = useState(false)
+  const [showSplash, setShowSplash] = useState(true)
   const [lastSearch, setLastSearch] = useState<any>(null)
   const searchInputRef = useRef<HTMLTextAreaElement>(null)
+  const handleSplashDone = useCallback(() => setShowSplash(false), [])
 
   const t = I18N[lang]
   const [stateLoaded, setStateLoaded] = useState(false)
@@ -57,6 +52,7 @@ export default function App() {
 
   // Keyboard shortcuts: /, 1-5, A (audit), ? (help), Esc (close)
   useEffect(() => {
+    if (showSplash) return
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null
       const tag = target?.tagName?.toLowerCase()
@@ -90,7 +86,7 @@ export default function App() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+  }, [showSplash])
 
   // Default Inspector highlight dynamically resolved from backend extraction
   useEffect(() => {
@@ -223,6 +219,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-ink">
+      {showSplash && <SplashScreen subtitle={t.brandSub} onDone={handleSplashDone} />}
+
       {/* Editorial Top Header */}
       <header className="sticky top-0 z-30 border-b border-vaidh-border bg-[#FAF9F6]/95 backdrop-blur">
         <div className="mx-auto flex max-w-[1380px] flex-wrap items-center justify-between gap-4 px-6 py-3.5">

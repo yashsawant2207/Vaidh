@@ -42,3 +42,69 @@ mark.source-highlight {
 .pill-invoice {
   @apply bg-[#FEF3C7] text-[#92400E];
 }
+
+@keyframes vaidh-logo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes vaidh-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vaidh-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.splash-logo-in {
+  animation: vaidh-logo-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-text-in {
+  animation: vaidh-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.splash-rule-in {
+  animation: vaidh-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.splash-sub-in {
+  animation: vaidh-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+}
+
+.splash-progress-bar {
+  transform-origin: left center;
+  animation-name: vaidh-progress;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-logo-in,
+  .splash-text-in,
+  .splash-rule-in,
+  .splash-sub-in,
+  .splash-progress-bar {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
