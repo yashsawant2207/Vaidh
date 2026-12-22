@@ -1,0 +1,446 @@
+{
+  "selected_document_ids": [
+    "statute-contract-extract",
+    "statute-arbitration-extract",
+    "statute-limitation-extract",
+    "sc-796c056cd27c4167",
+    "sc-2438a5933b0f5db1",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-efbf193a24e75f12",
+    "sc-4c4284c9c3e39208",
+    "sc-26aa2adfaf277f30",
+    "sc-a2ed0c333c005b26"
+  ],
+  "selected_document_count": 11,
+  "node_count": 16,
+  "edge_count": 14,
+  "nodes": [
+    {
+      "id": "doc::statute-contract-extract",
+      "node_type": "statutory_extract",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "text_sha256": "aa0c202aa347de516e774e7901d1a3f10a1e6583e199214f0959cea754f7693a"
+    },
+    {
+      "id": "doc::statute-arbitration-extract",
+      "node_type": "statutory_extract",
+      "document_id": "statute-arbitration-extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "text_sha256": "ad5d7f41a73f8c2ca7a16693eba03666e894f46cf30c5972176c7cfe9636ad95"
+    },
+    {
+      "id": "doc::statute-limitation-extract",
+      "node_type": "statutory_extract",
+      "document_id": "statute-limitation-extract",
+      "title": "Limitation Act, 1963 - supplied page 10",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "text_sha256": "a36b17d1dd09b349999e6746654f42a2013a6b544aa7aff71df740dd1ab986f5"
+    },
+    {
+      "id": "doc::sc-796c056cd27c4167",
+      "node_type": "judgment",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "decision_date": "1963-01-15",
+      "document_type": "judgment",
+      "text_sha256": "796c056cd27c41677f10ae6eca7d4372b42e7b8464ad9c05f0cc2c7609c52da6"
+    },
+    {
+      "id": "doc::sc-2438a5933b0f5db1",
+      "node_type": "judgment",
+      "document_id": "sc-2438a5933b0f5db1",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2003-04-17",
+      "document_type": "judgment",
+      "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db"
+    },
+    {
+      "id": "doc::sc-7e4e483983b04ca5",
+      "node_type": "judgment",
+      "document_id": "sc-7e4e483983b04ca5",
+      "title": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19",
+      "document_type": "judgment",
+      "text_sha256": "7e4e483983b04ca567c02a9ad4ec496ac991355b66f2449ad82a7098b4761bb2"
+    },
+    {
+      "id": "doc::sc-8fcec41b4f558d04",
+      "node_type": "judgment",
+      "document_id": "sc-8fcec41b4f558d04",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "decision_date": "1953-11-16",
+      "document_type": "judgment",
+      "text_sha256": "8fcec41b4f558d046b0c024d50f40ebcec4804d05d8d12fbcc89e4200d8cc23a"
+    },
+    {
+      "id": "doc::sc-efbf193a24e75f12",
+      "node_type": "judgment",
+      "document_id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "court": "Supreme Court of India",
+      "decision_date": "2011-01-14",
+      "document_type": "judgment",
+      "text_sha256": "efbf193a24e75f12c6b352778e9b4692f8f7fb28334db0a18c091cf4f2b6327f"
+    },
+    {
+      "id": "doc::sc-4c4284c9c3e39208",
+      "node_type": "judgment",
+      "document_id": "sc-4c4284c9c3e39208",
+      "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+      "court": "Supreme Court of India",
+      "decision_date": "1988-03-24",
+      "document_type": "judgment",
+      "text_sha256": "4c4284c9c3e3920876d597356ca4f868a31ffe99d5ca4dc455c4f216543c0bde"
+    },
+    {
+      "id": "doc::sc-26aa2adfaf277f30",
+      "node_type": "judgment",
+      "document_id": "sc-26aa2adfaf277f30",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19",
+      "document_type": "judgment",
+      "text_sha256": "26aa2adfaf277f30a7d9c08fbe96f90501bea5d62607e1e24d4e666954f230e8"
+    },
+    {
+      "id": "doc::sc-a2ed0c333c005b26",
+      "node_type": "judgment",
+      "document_id": "sc-a2ed0c333c005b26",
+      "title": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+      "court": "Supreme Court of India",
+      "decision_date": "2015-01-09",
+      "document_type": "judgment",
+      "text_sha256": "a2ed0c333c005b26224cdc4cfaea4568187501e57a8909d9e67368461512215b"
+    },
+    {
+      "id": "law::contract_act::s74",
+      "node_type": "law_section",
+      "label": "Section 74 (Indian Contract Act)",
+      "act": "contract"
+    },
+    {
+      "id": "law::contract_act::s73",
+      "node_type": "law_section",
+      "label": "Section 73 (Indian Contract Act)",
+      "act": "contract"
+    },
+    {
+      "id": "law::arbitration_act::s20",
+      "node_type": "law_section",
+      "label": "Section 20",
+      "act": "arbitration"
+    },
+    {
+      "id": "law::contract_act::s56",
+      "node_type": "law_section",
+      "label": "Section 56",
+      "act": "contract"
+    },
+    {
+      "id": "law::arbitration_act::s8",
+      "node_type": "law_section",
+      "label": "Section 8",
+      "act": "arbitration"
+    }
+  ],
+  "edges": [
+    {
+      "source": "doc::sc-796c056cd27c4167",
+      "target": "law::contract_act::s74",
+      "relation": "mentions_section",
+      "document_id": "sc-796c056cd27c4167",
+      "text_sha256": "796c056cd27c41677f10ae6eca7d4372b42e7b8464ad9c05f0cc2c7609c52da6",
+      "offset_start": 2683,
+      "offset_end": 3088,
+      "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-2438a5933b0f5db1",
+      "target": "law::arbitration_act::s20",
+      "relation": "mentions_section",
+      "document_id": "sc-2438a5933b0f5db1",
+      "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db",
+      "offset_start": 6463,
+      "offset_end": 6874,
+      "supporting_text": "ral tribunal is to conduct the proceedings in the manner it considers appropriate. This power includes the power to determine the admissibility, relevance, the materiality and weight of any evidence. Sections 20, 21 and 22 deal with place of arbitration, commencement of arbitral proceedings and language respectively. Thereafter, Sections 23, 24 and 25 deal with statements of claim and defence, hearings and w",
+      "disambiguation_note": "explicit_or_local_arbitration_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-2438a5933b0f5db1",
+      "target": "law::contract_act::s74",
+      "relation": "mentions_section",
+      "document_id": "sc-2438a5933b0f5db1",
+      "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db",
+      "offset_start": 48367,
+      "offset_end": 48777,
+      "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-2438a5933b0f5db1",
+      "target": "law::contract_act::s73",
+      "relation": "mentions_section",
+      "document_id": "sc-2438a5933b0f5db1",
+      "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db",
+      "offset_start": 56131,
+      "offset_end": 56542,
+      "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-2438a5933b0f5db1",
+      "target": "law::contract_act::s56",
+      "relation": "mentions_section",
+      "document_id": "sc-2438a5933b0f5db1",
+      "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db",
+      "offset_start": 70776,
+      "offset_end": 71186,
+      "supporting_text": " was a general reference and not a specific reference on any question of law then the award can be set aside if it demonstrated to be erroneous on the face of it. The Court, in that case, considering Section 56 of the Indian Contract Act held that the Indian Contract Act does not enable a party to a contract to ignore the express provisions thereof and to claim payment of consideration for performance of th",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-7e4e483983b04ca5",
+      "target": "law::contract_act::s74",
+      "relation": "mentions_section",
+      "document_id": "sc-7e4e483983b04ca5",
+      "text_sha256": "7e4e483983b04ca567c02a9ad4ec496ac991355b66f2449ad82a7098b4761bb2",
+      "offset_start": 112,
+      "offset_end": 517,
+      "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-8fcec41b4f558d04",
+      "target": "law::contract_act::s56",
+      "relation": "mentions_section",
+      "document_id": "sc-8fcec41b4f558d04",
+      "text_sha256": "8fcec41b4f558d046b0c024d50f40ebcec4804d05d8d12fbcc89e4200d8cc23a",
+      "offset_start": 240,
+      "offset_end": 645,
+      "supporting_text": " INFO: R 1958 SC 328 (25) RF 1959 SC 135 (20) R 1965 SC1523 (1) R 1968 SC1024 (8) R 1971 SC1756 (11) F 1977 SC1019 (1,11) A 1980 SC1717 (26) A 1980 SC1717 (26)\n\nACT: Indian Contract Act (IX of 1872), s. 56- Agreement to sell land-Doctrine of frustration- Applicability-Doctrine whether applicable in India- Scope of s. 56 Impossible meaning of- Agreement for sale of land-Buyer's rights-English and Indian",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-4c4284c9c3e39208",
+      "target": "law::arbitration_act::s8",
+      "relation": "mentions_section",
+      "document_id": "sc-4c4284c9c3e39208",
+      "text_sha256": "4c4284c9c3e3920876d597356ca4f868a31ffe99d5ca4dc455c4f216543c0bde",
+      "offset_start": 168,
+      "offset_end": 578,
+      "supporting_text": "ABYASACHI (J) RANGNATHAN, S.\n\nCITATION: 1988 AIR 1007 1988 SCR (3) 351 1988 SCC (2) 338 JT 1988 (2) 6 1988 SCALE (1)612\n\nCITATOR INFO: R 1988 SC1172 (8) R 1992 SC1918 (8)\n\nACT: Arbitration Act, 1940: Sections 8 and 20-Dispute- Existence of-Essential for appointment of arbitrator-What constitutes a dispute-Whether a dispute has arisen or not- Depends on facts and circumstances of a case. Limitation Act, 1963",
+      "disambiguation_note": "explicit_or_local_arbitration_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-4c4284c9c3e39208",
+      "target": "law::arbitration_act::s20",
+      "relation": "mentions_section",
+      "document_id": "sc-4c4284c9c3e39208",
+      "text_sha256": "4c4284c9c3e3920876d597356ca4f868a31ffe99d5ca4dc455c4f216543c0bde",
+      "offset_start": 471,
+      "offset_end": 876,
+      "supporting_text": "ute-Whether a dispute has arisen or not- Depends on facts and circumstances of a case. Limitation Act, 1963: Article 137-Petition/application filed in a civil court-Applicability to-Application under s. 20 of the Arbitration Act-Period of limitation-What is- Accrual of cause of action-When arises.\n\nHEADNOTE:% The appellant undertook construction of certain houses for the respondent-Development Authorit",
+      "disambiguation_note": "explicit_or_local_arbitration_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-26aa2adfaf277f30",
+      "target": "law::contract_act::s74",
+      "relation": "mentions_section",
+      "document_id": "sc-26aa2adfaf277f30",
+      "text_sha256": "26aa2adfaf277f30a7d9c08fbe96f90501bea5d62607e1e24d4e666954f230e8",
+      "offset_start": 2899,
+      "offset_end": 3309,
+      "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-a2ed0c333c005b26",
+      "target": "law::contract_act::s74",
+      "relation": "mentions_section",
+      "document_id": "sc-a2ed0c333c005b26",
+      "text_sha256": "a2ed0c333c005b26224cdc4cfaea4568187501e57a8909d9e67368461512215b",
+      "offset_start": 32897,
+      "offset_end": 33307,
+      "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "doc::sc-a2ed0c333c005b26",
+      "target": "law::contract_act::s73",
+      "relation": "mentions_section",
+      "document_id": "sc-a2ed0c333c005b26",
+      "text_sha256": "a2ed0c333c005b26224cdc4cfaea4568187501e57a8909d9e67368461512215b",
+      "offset_start": 35852,
+      "offset_end": 36263,
+      "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf",
+      "disambiguation_note": "explicit_or_local_contract_act_context",
+      "caveat": "Mention indicates citation/discussion only, not approval or current-law status."
+    },
+    {
+      "source": "law::contract_act::s74",
+      "target": "doc::statute-contract-extract",
+      "relation": "defined_in_statute",
+      "document_id": "statute-contract-extract",
+      "text_sha256": "aa0c202aa347de516e774e7901d1a3f10a1e6583e199214f0959cea754f7693a",
+      "offset_start": 11960,
+      "offset_end": 12520,
+      "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat",
+      "disambiguation_note": "direct_statutory_heading_match"
+    },
+    {
+      "source": "law::contract_act::s73",
+      "target": "doc::statute-contract-extract",
+      "relation": "defined_in_statute",
+      "document_id": "statute-contract-extract",
+      "text_sha256": "aa0c202aa347de516e774e7901d1a3f10a1e6583e199214f0959cea754f7693a",
+      "offset_start": 1996,
+      "offset_end": 2556,
+      "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp",
+      "disambiguation_note": "direct_statutory_heading_match"
+    }
+  ],
+  "ambiguous_mentions_sample": [
+    {
+      "document_id": "sc-796c056cd27c4167",
+      "mention": "s. 74",
+      "offset_start": 24867,
+      "offset_end": 24872,
+      "reason": "ambiguous_unqualified_s74_default_contract_act",
+      "resolved_to": "law::contract_act::s74"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "mention": "Section 73",
+      "offset_start": 33817,
+      "offset_end": 33827,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-7e4e483983b04ca5",
+      "mention": "s. 74",
+      "offset_start": 2935,
+      "offset_end": 2940,
+      "reason": "ambiguous_unqualified_s74_default_contract_act",
+      "resolved_to": "law::contract_act::s74"
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "s. 20",
+      "offset_start": 1933,
+      "offset_end": 1938,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "s. 20",
+      "offset_start": 3243,
+      "offset_end": 3248,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 5472,
+      "offset_end": 5482,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 5821,
+      "offset_end": 5831,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 6400,
+      "offset_end": 6410,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 7169,
+      "offset_end": 7179,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 8653,
+      "offset_end": 8663,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 9010,
+      "offset_end": 9020,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-a2ed0c333c005b26",
+      "mention": "Section 20",
+      "offset_start": 15350,
+      "offset_end": 15360,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    }
+  ],
+  "missing_metadata_docs": [
+    {
+      "document_id": "statute-contract-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    },
+    {
+      "document_id": "statute-arbitration-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    },
+    {
+      "document_id": "statute-limitation-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "ocr_cer": [
+    {
+      "document_id": "controlled-ocr-en",
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page": 1,
+      "language": "en",
+      "extraction_method": "ocr_easyocr",
+      "fallback_reason": "forced_ocr",
+      "reference_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this page.\n",
+      "extracted_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record:\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage:",
+      "ref_chars_raw": 319,
+      "edit_dist_raw": 5,
+      "cer_raw": 0.0157,
+      "cer_raw_pct": 1.57,
+      "ref_chars_norm": 318,
+      "edit_dist_norm": 3,
+      "cer_norm": 0.0094,
+      "cer_norm_pct": 0.94,
+      "edit_dist_num_norm": 3,
+      "cer_num_norm": 0.0094,
+      "cer_num_norm_pct": 0.94,
+      "normalisation_rule": "NFC Unicode normalization + collapse consecutive whitespace to single space + strip (raw OCR untouched; secondary diagnostic maps Devanagari digits ०-९ to 0-9)",
+      "critical_tokens_preserved": {
+        "OCR-2026-004": true,
+        "INR 480,000": true,
+        "INR 80,000": true,
+        "NOT": true,
+        "not": true
+      },
+      "all_critical_tokens_preserved": true,
+      "critical_tokens_after_digit_norm": {
+        "OCR-2026-004": true,
+        "INR 480,000": true,
+        "INR 80,000": true,
+        "NOT": true,
+        "not": true
+      }
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page": 1,
+      "language": "hi",
+      "extraction_method": "ocr_easyocr",
+      "fallback_reason": "forced_ocr",
+      "reference_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: OCR-2026-004। कुल चालान राशि: 4,80,000 रुपये।\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n",
+      "extracted_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ हैl यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR-२O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं है| पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें|",
+      "ref_chars_raw": 308,
+      "edit_dist_raw": 29,
+      "cer_raw": 0.0942,
+      "cer_raw_pct": 9.42,
+      "ref_chars_norm": 307,
+      "edit_dist_norm": 28,
+      "cer_norm": 0.0912,
+      "cer_norm_pct": 9.12,
+      "edit_dist_num_norm": 11,
+      "cer_num_norm": 0.0358,
+      "cer_num_norm_pct": 3.58,
+      "normalisation_rule": "NFC Unicode normalization + collapse consecutive whitespace to single space + strip (raw OCR untouched; secondary diagnostic maps Devanagari digits ०-९ to 0-9)",
+      "critical_tokens_preserved": {
+        "OCR-2026-004": false,
+        "4,80,000": false,
+        "80,000": false,
+        "नहीं": true
+      },
+      "all_critical_tokens_preserved": false,
+      "critical_tokens_after_digit_norm": {
+        "OCR-2026-004": false,
+        "4,80,000": true,
+        "80,000": true,
+        "नहीं": true
+      }
+    }
+  ],
+  "ner_checked_sample": {
+    "sample_docs": 5,
+    "gold_entity_count": 36,
+    "predicted_entity_count": 36,
+    "tp": 36,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "note": "Checked expected-entity list covers core payment/party/date/invoice anchors; extra legitimate entities extracted by regex (e.g., total invoice INR 480,000 or invoice dates) appear in `fp` under strict checked-subset scoring.",
+    "per_doc": [
+      {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "gold_expected": [
+          [
+            "12 February 2026",
+            "DATE"
+          ],
+          [
+            "15 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 400,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 80,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ],
+        "predicted": [
+          [
+            "12 February 2026",
+            "DATE"
+          ],
+          [
+            "15 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 400,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 80,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ]
+      },
+      {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "gold_expected": [
+          [
+            "28 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ],
+        "predicted": [
+          [
+            "28 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ]
+      },
+      {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "gold_expected": [
+          [
+            "28 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "30 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ],
+        "predicted": [
+          [
+            "28 March 2026",
+            "DATE"
+          ],
+          [
+            "29 March 2026",
+            "DATE"
+          ],
+          [
+            "30 March 2026",
+            "DATE"
+          ],
+          [
+            "Aster Components",
+            "ORG"
+          ],
+          [
+            "Horizon Assemblies",
+            "ORG"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ]
+        ]
+      },
+      {
+        "document_id": "matter-b-note",
+        "version_id": "v1",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "gold_expected": [
+          [
+            "7 April 2026",
+            "DATE"
+          ],
+          [
+            "Coastal Devices",
+            "ORG"
+          ],
+          [
+            "INR 160,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 210,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 320,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ],
+          [
+            "Malabar Trading",
+            "ORG"
+          ]
+        ],
+        "predicted": [
+          [
+            "7 April 2026",
+            "DATE"
+          ],
+          [
+            "Coastal Devices",
+            "ORG"
+          ],
+          [
+            "INR 160,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 210,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 320,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ],
+          [
+            "Malabar Trading",
+            "ORG"
+          ]
+        ]
+      },
+      {
+        "document_id": "matter-b-response",
+        "version_id": "v1",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "gold_expected": [
+          [
+            "7 April 2026",
+            "DATE"
+          ],
+          [
+            "Coastal Devices",
+            "ORG"
+          ],
+          [
+            "INR 160,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ],
+          [
+            "Malabar Trading",
+            "ORG"
+          ]
+        ],
+        "predicted": [
+          [
+            "7 April 2026",
+            "DATE"
+          ],
+          [
+            "Coastal Devices",
+            "ORG"
+          ],
+          [
+            "INR 160,000",
+            "AMOUNT"
+          ],
+          [
+            "INR 480,000",
+            "AMOUNT"
+          ],
+          [
+            "INV-2026-017",
+            "INVOICE_REF"
+          ],
+          [
+            "Malabar Trading",
+            "ORG"
+          ]
+        ]
+      }
+    ]
+  },
+  "public_sample_pages": [
+    {
+      "document_id": "statute-contract-extract-source",
+      "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "page": 31,
+      "language": "en",
+      "extraction_method": "native_pymupdf",
+      "fallback_triggered": false,
+      "fallback_reason": "native_text_clean",
+      "char_count": 4671,
+      "entity_count": 10,
+      "negation_tokens_present": [
+        "not",
+        "no"
+      ],
+      "preview": "31    (n)A contracts to pay a sum of money to B on a day specified. A does not pay the money on that day, B, in consequence of  not receiving the money on that day, is unable to pay his debts, and is totally ruined. A is"
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "page": 2,
+      "language": "hi",
+      "extraction_method": "native_pymupdf",
+      "fallback_triggered": false,
+      "fallback_reason": "native_text_clean",
+      "char_count": 2967,
+      "entity_count": 0,
+      "negation_tokens_present": [],
+      "preview": "  2  (छ) िह करार जो विवित: प्रितणिीय ि हो, िून् य कहलाता है;    (ज) िह करार, जो विवित: प्रितणिीय हो, संविदा है;    (झ) िह करार, जो उसके पिकारों में से एक या अविक के विकल् प पर तो विवि द्वारा प्रितणिीय हो, ककंतु अन् य  पि"
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page": 1,
+      "language": "en",
+      "extraction_method": "ocr_easyocr",
+      "fallback_triggered": true,
+      "fallback_reason": "image_only_page",
+      "char_count": 317,
+      "entity_count": 3,
+      "negation_tokens_present": [
+        "NOT",
+        "not"
+      ],
+      "preview": "SYNTHETIC OCR EXERCISE This is a controlled assessment page, not a court record: Invoice reference: OCR-2026-004. Total invoice amount: INR 480,000 The amount received was INR 80,000. The invoice has NOT been fully paid."
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page": 1,
+      "language": "hi",
+      "extraction_method": "ocr_easyocr",
+      "fallback_triggered": true,
+      "fallback_reason": "image_only_page",
+      "char_count": 307,
+      "entity_count": 2,
+      "negation_tokens_present": [
+        "नहीं"
+      ],
+      "preview": "कृत्रिम ओसीआर अभ्यास यह केवल मूल्यांकन के लिए बनाया गया पृष्ठ हैl यह किसी अदालत का दस्तावेज नहीं है| चालान संख्याः OCR-२O२६-००४| कुल चालान राशिः ४,८०,००० रुपये| प्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ"
+    }
+  ],
+  "duplicate_checks": [
+    {
+      "document_id": "statute-contract-extract-source",
+      "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "language": "en",
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    },
+    {
+      "document_id": "statute-arbitration-extract-source",
+      "path": "data/raw_pdfs/statute-arbitration_source_en.pdf",
+      "language": "en",
+      "sha256": "6fb32e5ffe2581740345d948c1e362bfbb5018ca7958932cde8ca92436485b6c",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    },
+    {
+      "document_id": "statute-limitation-extract-source",
+      "path": "data/raw_pdfs/statute-limitation_source_en.pdf",
+      "language": "en",
+      "sha256": "570bb159bd1eb3452da545d922f24ccb012f4b8fef0ce45fe48798d929577cc6",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "language": "hi",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+      "language": "hi",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "is_duplicate": true,
+      "duplicate_of": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "decision": "Exact byte duplicate of data/raw_pdfs/statute_contract_source_hi.pdf — alias retained, no new document created."
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "language": "en",
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "language": "hi",
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "decision": "Primary unique source file."
+    }
+  ],
+  "limitations": [
+    "EasyOCR Hindi output can occasionally misread conjunct Devanagari glyphs or danda (।) punctuation, raising CER even when amounts are readable.",
+    "Rule-based NER achieves high recall on structured Indian legal tokens (INR/Rs, dates, Sections, invoice IDs) but will miss arbitrary unseen person/company names."
+  ]
+}

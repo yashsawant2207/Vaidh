@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Frontend dependencies (compiled frontend/dist is kept for single-command run)
+frontend/node_modules/
+frontend/.vite/
+
+# Large model checkpoints (>100 MB exceeds GitHub file size limit; regenerate via scripts/)
+artifacts/models/
+
+# Runtime caches & user uploads
+artifacts/uploads/
+artifacts/ocr_cache/
+
+# Environment / secrets / logs / OS files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

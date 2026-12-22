@@ -1,0 +1,287 @@
+{
+  "dataset_version": "applied-ai-assessment-five-days-v13",
+  "all_checks_passed": true,
+  "corpus": {
+    "records": 244,
+    "expected_records": 244,
+    "total_words": 1000000,
+    "expected_words": 1000000,
+    "type_counts": {
+      "judgment": 241,
+      "statutory_extract": 3
+    },
+    "words_by_type": {
+      "judgment": 995065,
+      "statutory_extract": 4935
+    },
+    "split_counts": {
+      "train": 201,
+      "dev": 30,
+      "public_eval": 10,
+      "shared_public_reference": 3
+    },
+    "missing_court_count": 3,
+    "missing_date_count": 3,
+    "sha256_mismatches": [],
+    "passed": true
+  },
+  "retrieval": {
+    "query_count": 10,
+    "reference_query_rows": 10,
+    "total_reference_passages": 11,
+    "unique_reference_doc_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-4c4284c9c3e39208",
+      "sc-796c056cd27c4167",
+      "sc-7e4e483983b04ca5",
+      "sc-8fcec41b4f558d04",
+      "sc-ab2a746e4d3deaf9",
+      "sc-abaf0e20b5b849c1",
+      "sc-cda23a965265eca6",
+      "sc-efbf193a24e75f12",
+      "statute-contract-extract"
+    ],
+    "unique_reference_case_families": [
+      "family-0c1ed13a09bc2452",
+      "family-43b8968773581a1b",
+      "family-48d44e95f30ff85b",
+      "family-9eae361f9632a3ef",
+      "family-b1735b60abed020d",
+      "family-b8beb9d864ac80cb",
+      "family-bf43129ed0d3f62b",
+      "family-e0cdeae6b5697a21",
+      "family-fe403131206b33ed",
+      "statute-contract-extract"
+    ],
+    "offset_errors": [],
+    "passed": true
+  },
+  "meetings": {
+    "manifest_entries": 100,
+    "total_meetings": 100,
+    "total_spans": 4546,
+    "label_count": 12,
+    "client_a_meeting_splits": [
+      "public_eval"
+    ],
+    "split_stats": {
+      "train": {
+        "meetings": 80,
+        "spans": 3893,
+        "role_counts": {
+          "OTHER": 650,
+          "DOCUMENT_STATUS": 324,
+          "OPEN_QUESTION": 264,
+          "RECOMMENDATION": 519,
+          "LEGAL_REFERENCE": 121,
+          "LEGAL_INTERPRETATION": 129,
+          "DECISION": 414,
+          "ACTION_ITEM": 727,
+          "DEADLINE": 282,
+          "FACT": 212,
+          "RISK": 129,
+          "SCHEDULED_EVENT": 122
+        }
+      },
+      "dev": {
+        "meetings": 10,
+        "spans": 316,
+        "role_counts": {
+          "FACT": 33,
+          "DOCUMENT_STATUS": 16,
+          "SCHEDULED_EVENT": 17,
+          "ACTION_ITEM": 44,
+          "DEADLINE": 24,
+          "RECOMMENDATION": 36,
+          "DECISION": 35,
+          "OPEN_QUESTION": 35,
+          "RISK": 21,
+          "OTHER": 21,
+          "LEGAL_INTERPRETATION": 17,
+          "LEGAL_REFERENCE": 17
+        }
+      },
+      "public_eval": {
+        "meetings": 10,
+        "spans": 337,
+        "role_counts": {
+          "OTHER": 34,
+          "FACT": 41,
+          "DOCUMENT_STATUS": 16,
+          "RECOMMENDATION": 45,
+          "DECISION": 37,
+          "ACTION_ITEM": 58,
+          "DEADLINE": 23,
+          "SCHEDULED_EVENT": 16,
+          "OPEN_QUESTION": 24,
+          "RISK": 14,
+          "LEGAL_INTERPRETATION": 13,
+          "LEGAL_REFERENCE": 16
+        }
+      }
+    },
+    "offset_errors_count": 0,
+    "offset_errors_sample": [],
+    "invalid_labels": [],
+    "passed": true
+  },
+  "pdfs_and_references": {
+    "public_sample_pdfs": [
+      {
+        "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+        "total_pages": 53,
+        "target_page_1idx": 31,
+        "language": "en",
+        "native_text_len": 4670,
+        "image_count_on_target_page": 0,
+        "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+        "sample_preview": "31    (n)A contracts to pay a sum of money to B on a day specified. A does not pay the money on that day, B, in consequence of  not receiving the money on that "
+      },
+      {
+        "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+        "total_pages": 41,
+        "target_page_1idx": 2,
+        "language": "hi",
+        "native_text_len": 2964,
+        "image_count_on_target_page": 0,
+        "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+        "sample_preview": "  2  (छ) िह करार जो विवित: प्रितणिीय ि हो, िून् य कहलाता है;    (ज) िह करार, जो विवित: प्रितणिीय हो, संविदा है;    (झ) िह करार, जो उसके पिकारों में से एक या अवि"
+      },
+      {
+        "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+        "total_pages": 1,
+        "target_page_1idx": 1,
+        "language": "en",
+        "native_text_len": 0,
+        "image_count_on_target_page": 1,
+        "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+        "sample_preview": ""
+      },
+      {
+        "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+        "total_pages": 1,
+        "target_page_1idx": 1,
+        "language": "hi",
+        "native_text_len": 0,
+        "image_count_on_target_page": 1,
+        "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+        "sample_preview": ""
+      }
+    ],
+    "client_pdfs": [
+      {
+        "group": "client_a",
+        "path": "data/matters/matter-a/petition.pdf",
+        "total_pages": 1,
+        "native_text_len": 1013,
+        "has_unicode_ligatures": true,
+        "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+        "text_nfkc_preview": "ASTER COMPONENTS - PETITION SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. P1. Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice IN"
+      },
+      {
+        "group": "client_a",
+        "path": "data/matters/matter-a/response_v1.pdf",
+        "total_pages": 1,
+        "native_text_len": 855,
+        "has_unicode_ligatures": true,
+        "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+        "text_nfkc_preview": "HORIZON ASSEMBLIES - RESPONSE V1 SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoi"
+      },
+      {
+        "group": "client_a",
+        "path": "data/matters/matter-a/response_v2.pdf",
+        "total_pages": 1,
+        "native_text_len": 969,
+        "has_unicode_ligatures": true,
+        "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+        "text_nfkc_preview": "HORIZON ASSEMBLIES - RESPONSE V2 SYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document. R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoi"
+      },
+      {
+        "group": "client_b",
+        "path": "data/matters/matter-b/private_note.pdf",
+        "total_pages": 1,
+        "native_text_len": 563,
+        "has_unicode_ligatures": true,
+        "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+        "text_nfkc_preview": "MALABAR TRADING - PRIVATE MATTER NOTE SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. B1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-0"
+      },
+      {
+        "group": "client_b",
+        "path": "data/matters/matter-b/response.pdf",
+        "total_pages": 1,
+        "native_text_len": 493,
+        "has_unicode_ligatures": true,
+        "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+        "text_nfkc_preview": "COASTAL DEVICES - RESPONSE SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document. B4. Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR 480,000. B5. Coa"
+      }
+    ],
+    "hindi_duplicate_check": {
+      "original_sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "duplicate_sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "identical_bytes": true
+    },
+    "claim_checks_count": 9,
+    "claim_pdf_offset_audit": [
+      {
+        "claim_id": "C01",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C02",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C03",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C04",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C05",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C06",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C07",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      },
+      {
+        "claim_id": "C08",
+        "exact_slice_match": true,
+        "substring_in_raw_pymupdf": true,
+        "substring_in_nfkc_pymupdf": true
+      }
+    ],
+    "ocr_ground_truth_count": 2,
+    "review_example_fields": [
+      "payment_status",
+      "amount_paid",
+      "payment_date"
+    ],
+    "statute_sources_present": {
+      "data/raw_pdfs/statute-contract_source_en.pdf": true,
+      "data/raw_pdfs/statute-arbitration_source_en.pdf": true,
+      "data/raw_pdfs/statute-limitation_source_en.pdf": true
+    },
+    "passed": true
+  }
+}

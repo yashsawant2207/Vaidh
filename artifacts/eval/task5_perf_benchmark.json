@@ -1,0 +1,57 @@
+{
+  "operation_timed": "Hybrid (top-20 from 244 records / 1,000,000 words) + Reranker (config_a) on Q01\u2013Q10",
+  "optimization_changed": "Batched FP16 cross-encoder reranking (batch_size 1 -> 20, FP32 -> FP16) + query-embedding cache (keyed strictly by query text for public corpus only).",
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_cores_logical": 16,
+    "system_ram_gib": 23.64,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "cuda_available": true
+  },
+  "before": {
+    "label": "before_unbatched_fp32_nocache",
+    "batch_size": 1,
+    "use_fp16": false,
+    "use_query_cache": false,
+    "queries": 10,
+    "repeats": 2,
+    "total_requests_timed": 20,
+    "mean_latency_ms": 308.92,
+    "median_latency_ms": 185.44,
+    "p95_latency_ms": 212.79,
+    "peak_ram_mib": 1493.91,
+    "peak_gpu_vram_mib": 550.09,
+    "passage_recall@5": 0.85,
+    "passage_mrr@5": 0.49
+  },
+  "after": {
+    "label": "after_batched_fp16_cached",
+    "batch_size": 20,
+    "use_fp16": true,
+    "use_query_cache": true,
+    "queries": 10,
+    "repeats": 2,
+    "total_requests_timed": 20,
+    "mean_latency_ms": 72.21,
+    "median_latency_ms": 69.97,
+    "p95_latency_ms": 103.59,
+    "peak_ram_mib": 1604.16,
+    "peak_gpu_vram_mib": 430.08,
+    "passage_recall@5": 0.85,
+    "passage_mrr@5": 0.49
+  },
+  "mean_latency_reduction_pct": 76.6,
+  "ram_reduction_pct": -7.4,
+  "quality_parity": true,
+  "decision": "KEEP",
+  "corpus_growth_analysis": {
+    "scales_10x_100x_first_bottleneck": "Pure-Python BM25Okapi scoring (bm25.get_scores) scales linearly over all passages on CPU and becomes slow first before FAISS IndexFlatIP; at 100x (~100M words / ~450k passages), exact flat FAISS scans and full-corpus dense index build time also dominate memory and latency.",
+    "would_gpu_help": "GPU strongly accelerates offline BGE embedding generation and online cross-encoder reranking (20-pair batched forward pass), but does NOT speed up Python BM25 tokenization/scoring or PDF OCR-free native parsing.",
+    "recommended_next_steps": [
+      "Swap BM25Okapi for Rust/C++-backed bm25s or Lucene/OpenSearch inverted index.",
+      "Replace FAISS IndexFlatIP with IndexIVFFlat or IndexHNSWFlat for sub-linear approximate vector search.",
+      "Keep cross-encoder reranking strictly on top-20/top-50 candidates in FP16 batches."
+    ]
+  }
+}

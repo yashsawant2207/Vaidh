@@ -1,0 +1,75 @@
+{
+  "all_passed": true,
+  "passed_count": 5,
+  "total_checks": 5,
+  "checks": [
+    {
+      "id": "duplicate",
+      "passed": true,
+      "evidence": {
+        "document_id": "statute-contract-source-hi",
+        "path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+        "language": "hi",
+        "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+        "is_duplicate": true,
+        "duplicate_of": "data/raw_pdfs/statute_contract_source_hi.pdf",
+        "decision": "Exact byte duplicate of data/raw_pdfs/statute_contract_source_hi.pdf — alias retained, no new document created."
+      }
+    },
+    {
+      "id": "revision",
+      "passed": true,
+      "evidence": {
+        "v1_date": "2026-03-28",
+        "v2_date": "2026-03-30",
+        "petition_date_under_v2": null,
+        "old_v1_superseded_by": "v2",
+        "old_v1_still_has_28_march": true
+      }
+    },
+    {
+      "id": "scope-a",
+      "passed": true,
+      "evidence": {
+        "accessible_client_docs": [
+          "matter-a-petition",
+          "matter-a-response",
+          "matter-a-response"
+        ]
+      }
+    },
+    {
+      "id": "scope-b",
+      "passed": true,
+      "evidence": {
+        "accessible_client_docs": [
+          "matter-b-note",
+          "matter-b-response"
+        ],
+        "canary_A_CEDAR_741_leaked": false,
+        "matter_a_pdf_blocked_for_b": true,
+        "matter_a_minutes_blocked_for_b": true,
+        "matter_b_invoice_note_preview": "MALABAR TRADING - PRIVATE MATTER NOTE SYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document. B1. Malabar Trading has a supplier dispute with Coasta"
+      }
+    },
+    {
+      "id": "failure",
+      "passed": true,
+      "evidence": {
+        "corrupt_pdf_diagnostic": {
+          "failed_step": "task1_ingest.extract_pdf_page.open",
+          "file": "aae029316f50_deliberately_corrupt.pdf",
+          "error_type": "FileDataError",
+          "message": "Cannot open PDF file: Failed to open file 'C:\\\\Users\\\\Yash Sawant\\\\Desktop\\\\Projects\\\\Applied_AI_Student_Pack(5)\\\\Applied_AI_Student_Pack\\\\artifacts\\\\uploads\\\\aae029316f50_deliberately_corrupt.pdf' as type pdf.",
+          "recovery": "Verify the file is a valid, unencrypted PDF and retry."
+        },
+        "unavailable_model_diagnostic": {
+          "failed_step": "task3_rerank.score_candidates",
+          "error_type": "SimulatedModelUnavailableError",
+          "message": "Preferred cross-encoder reranker model is temporarily unavailable (simulated failure).",
+          "recovery": "Falling back to un-reranked Hybrid RRF order. Toggle off 'Sim Failure' to restore reranking."
+        }
+      }
+    }
+  ]
+}

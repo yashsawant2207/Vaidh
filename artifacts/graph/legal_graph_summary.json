@@ -1,0 +1,20 @@
+{
+  "selected_document_ids": [
+    "statute-contract-extract",
+    "statute-arbitration-extract",
+    "statute-limitation-extract",
+    "sc-796c056cd27c4167",
+    "sc-2438a5933b0f5db1",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-efbf193a24e75f12",
+    "sc-4c4284c9c3e39208",
+    "sc-26aa2adfaf277f30",
+    "sc-a2ed0c333c005b26"
+  ],
+  "selected_document_count": 11,
+  "node_count": 16,
+  "edge_count": 14,
+  "ambiguous_mention_count": 15,
+  "missing_metadata_doc_count": 3
+}

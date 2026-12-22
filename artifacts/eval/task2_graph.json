@@ -1,0 +1,1671 @@
+{
+  "graph_test_query_ids": [
+    "Q01",
+    "Q03",
+    "Q09"
+  ],
+  "selected_document_ids": [
+    "statute-contract-extract",
+    "statute-arbitration-extract",
+    "statute-limitation-extract",
+    "sc-796c056cd27c4167",
+    "sc-2438a5933b0f5db1",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-efbf193a24e75f12",
+    "sc-4c4284c9c3e39208",
+    "sc-26aa2adfaf277f30",
+    "sc-a2ed0c333c005b26"
+  ],
+  "selected_document_count": 11,
+  "node_count": 16,
+  "edge_count": 14,
+  "averages_3_cases": {
+    "graph_off": {
+      "passage_recall@5": 0.6667,
+      "passage_mrr@5": 0.4444,
+      "doc_recall@5": 1.0,
+      "doc_mrr@5": 0.75
+    },
+    "graph_on": {
+      "passage_recall@5": 0.6667,
+      "passage_mrr@5": 0.4444,
+      "doc_recall@5": 1.0,
+      "doc_mrr@5": 0.75
+    }
+  },
+  "cases": [
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "filter_diagnostics": {
+        "total_passages": 5109,
+        "eligible_passages": 2791,
+        "eligible_with_missing_court_or_date_kept": 0,
+        "excluded_by_reason": {
+          "after_decision_date_to": 2292,
+          "missing_court": 26
+        }
+      },
+      "graph_off": {
+        "passage_recall@5": 0.0,
+        "passage_mrr@5": 0.0,
+        "passage_first_hit_rank": null,
+        "passage_hits": 0,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.25,
+        "doc_first_hit_rank": 4,
+        "top5_doc_ids": [
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167"
+        ],
+        "top5_passage_ids": [
+          "sc-26aa2adfaf277f30::p0008",
+          "sc-7e4e483983b04ca5::p0011",
+          "sc-2438a5933b0f5db1::p0053",
+          "sc-796c056cd27c4167::p0023",
+          "sc-26aa2adfaf277f30::p0007"
+        ]
+      },
+      "graph_on": {
+        "passage_recall@5": 0.0,
+        "passage_mrr@5": 0.0,
+        "passage_first_hit_rank": null,
+        "passage_hits": 0,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.25,
+        "doc_first_hit_rank": 4,
+        "top5_doc_ids": [
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167"
+        ],
+        "top5_passage_ids": [
+          "sc-26aa2adfaf277f30::p0008",
+          "sc-7e4e483983b04ca5::p0011",
+          "sc-2438a5933b0f5db1::p0053",
+          "sc-796c056cd27c4167::p0023",
+          "sc-26aa2adfaf277f30::p0007"
+        ]
+      },
+      "delta_passage_mrr@5": 0.0,
+      "delta_doc_mrr@5": 0.0,
+      "delta_doc_recall@5": 0.0,
+      "examined_paths": [],
+      "blocked_attempts": [
+        {
+          "path_label": "doc::sc-26aa2adfaf277f30 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-7e4e483983b04ca5 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s73 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            },
+            {
+              "from": "law::contract_act::s73",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 1996,
+              "offset_end": 2556,
+              "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-796c056cd27c4167 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-26aa2adfaf277f30 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "after_decision_date_to"
+        }
+      ],
+      "added_passages": [],
+      "answer_graph_off": {
+        "sufficient_evidence": true,
+        "answer_text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [sc-26aa2adfaf277f30:p0008] 74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. (limiting/opposing context) [sc-7e4e483983b04ca5:p0011] The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. (limiting/opposing context) [sc-26aa2adfaf277f30:p0007] 74 reasonable compensation not exceeding the penalty stipulated for. (limiting/opposing context) [sc-2438a5933b0f5db1:p0053] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. (limiting/opposing context) [sc-2438a5933b0f5db1:p0053]",
+        "sentences": [
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "citation": "sc-26aa2adfaf277f30:p0008",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0008",
+            "offset_start": 8116,
+            "offset_end": 9582,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+            "citation": "sc-7e4e483983b04ca5:p0011",
+            "document_id": "sc-7e4e483983b04ca5",
+            "passage_id": "sc-7e4e483983b04ca5::p0011",
+            "offset_start": 11472,
+            "offset_end": 12890,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India"
+          },
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation": "sc-26aa2adfaf277f30:p0007",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0007",
+            "offset_start": 6999,
+            "offset_end": 8346,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation": "sc-2438a5933b0f5db1:p0053",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0053",
+            "offset_start": 59559,
+            "offset_end": 60986,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "citation": "sc-2438a5933b0f5db1:p0053",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0053",
+            "offset_start": 59559,
+            "offset_end": 60986,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          }
+        ],
+        "opposing_evidence_included": true
+      },
+      "answer_graph_on": {
+        "sufficient_evidence": true,
+        "answer_text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [sc-26aa2adfaf277f30:p0008] 74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. (limiting/opposing context) [sc-7e4e483983b04ca5:p0011] The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. (limiting/opposing context) [sc-26aa2adfaf277f30:p0007] 74 reasonable compensation not exceeding the penalty stipulated for. (limiting/opposing context) [sc-2438a5933b0f5db1:p0053] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. (limiting/opposing context) [sc-2438a5933b0f5db1:p0053]",
+        "sentences": [
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "citation": "sc-26aa2adfaf277f30:p0008",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0008",
+            "offset_start": 8116,
+            "offset_end": 9582,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+            "citation": "sc-7e4e483983b04ca5:p0011",
+            "document_id": "sc-7e4e483983b04ca5",
+            "passage_id": "sc-7e4e483983b04ca5::p0011",
+            "offset_start": 11472,
+            "offset_end": 12890,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India"
+          },
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation": "sc-26aa2adfaf277f30:p0007",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0007",
+            "offset_start": 6999,
+            "offset_end": 8346,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation": "sc-2438a5933b0f5db1:p0053",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0053",
+            "offset_start": 59559,
+            "offset_end": 60986,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "citation": "sc-2438a5933b0f5db1:p0053",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0053",
+            "offset_start": 59559,
+            "offset_end": 60986,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          }
+        ],
+        "opposing_evidence_included": true
+      }
+    },
+    {
+      "query_id": "Q03",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "filter_diagnostics": {
+        "total_passages": 5109,
+        "eligible_passages": 2791,
+        "eligible_with_missing_court_or_date_kept": 0,
+        "excluded_by_reason": {
+          "after_decision_date_to": 2292,
+          "missing_court": 26
+        }
+      },
+      "graph_off": {
+        "passage_recall@5": 1.0,
+        "passage_mrr@5": 0.3333,
+        "passage_first_hit_rank": 3,
+        "passage_hits": 1,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0,
+        "doc_first_hit_rank": 1,
+        "top5_doc_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5"
+        ],
+        "top5_passage_ids": [
+          "sc-2438a5933b0f5db1::p0079",
+          "sc-26aa2adfaf277f30::p0011",
+          "sc-2438a5933b0f5db1::p0076",
+          "sc-2438a5933b0f5db1::p0077",
+          "sc-2438a5933b0f5db1::p0078"
+        ]
+      },
+      "graph_on": {
+        "passage_recall@5": 1.0,
+        "passage_mrr@5": 0.3333,
+        "passage_first_hit_rank": 3,
+        "passage_hits": 1,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0,
+        "doc_first_hit_rank": 1,
+        "top5_doc_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30"
+        ],
+        "top5_passage_ids": [
+          "sc-2438a5933b0f5db1::p0079",
+          "sc-26aa2adfaf277f30::p0011",
+          "sc-2438a5933b0f5db1::p0076",
+          "sc-2438a5933b0f5db1::p0077",
+          "sc-2438a5933b0f5db1::p0078"
+        ]
+      },
+      "delta_passage_mrr@5": 0.0,
+      "delta_doc_mrr@5": 0.0,
+      "delta_doc_recall@5": 0.0,
+      "examined_paths": [],
+      "blocked_attempts": [
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s73 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            },
+            {
+              "from": "law::contract_act::s73",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 1996,
+              "offset_end": 2556,
+              "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-26aa2adfaf277f30 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s73 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            },
+            {
+              "from": "law::contract_act::s73",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 1996,
+              "offset_end": 2556,
+              "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s73 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            },
+            {
+              "from": "law::contract_act::s73",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 1996,
+              "offset_end": 2556,
+              "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            },
+            {
+              "from": "law::contract_act::s74",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 11960,
+              "offset_end": 12520,
+              "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        },
+        {
+          "path_label": "doc::sc-2438a5933b0f5db1 --mentions_section--> law::contract_act::s73 --defined_in_statute--> doc::statute-contract-extract",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            },
+            {
+              "from": "law::contract_act::s73",
+              "relation": "defined_in_statute",
+              "to": "doc::statute-contract-extract",
+              "document_id": "statute-contract-extract",
+              "offset_start": 1996,
+              "offset_end": 2556,
+              "supporting_text": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nComp"
+            }
+          ],
+          "blocked_reason": "missing_court"
+        }
+      ],
+      "added_passages": [],
+      "answer_graph_off": {
+        "sufficient_evidence": true,
+        "answer_text": "If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'. (limiting/opposing context) [sc-2438a5933b0f5db1:p0079] Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [sc-26aa2adfaf277f30:p0011] (4) In some contracts, it would be impossible for the Court to assess the compensation arising from breach and if the compensation contemplated is not by way of penalty or unreasonable, Court can award the same if it is genuine pre-estimate by the parties as the measure of reasonable compensation. [sc-2438a5933b0f5db1:p0077] But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. [sc-26aa2adfaf277f30:p0011] In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. [sc-26aa2adfaf277f30:p0011]",
+        "sentences": [
+          {
+            "text": "If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'.",
+            "citation": "sc-2438a5933b0f5db1:p0079",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0079",
+            "offset_start": 89022,
+            "offset_end": 90201,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "(4) In some contracts, it would be impossible for the Court to assess the compensation arising from breach and if the compensation contemplated is not by way of penalty or unreasonable, Court can award the same if it is genuine pre-estimate by the parties as the measure of reasonable compensation.",
+            "citation": "sc-2438a5933b0f5db1:p0077",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0077",
+            "offset_start": 86818,
+            "offset_end": 88127,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          }
+        ],
+        "opposing_evidence_included": true
+      },
+      "answer_graph_on": {
+        "sufficient_evidence": true,
+        "answer_text": "If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'. (limiting/opposing context) [sc-2438a5933b0f5db1:p0079] Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [sc-26aa2adfaf277f30:p0011] (4) In some contracts, it would be impossible for the Court to assess the compensation arising from breach and if the compensation contemplated is not by way of penalty or unreasonable, Court can award the same if it is genuine pre-estimate by the parties as the measure of reasonable compensation. [sc-2438a5933b0f5db1:p0077] But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. [sc-26aa2adfaf277f30:p0011] In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. [sc-26aa2adfaf277f30:p0011]",
+        "sentences": [
+          {
+            "text": "If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'.",
+            "citation": "sc-2438a5933b0f5db1:p0079",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0079",
+            "offset_start": 89022,
+            "offset_end": 90201,
+            "pdf_page": null,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "(4) In some contracts, it would be impossible for the Court to assess the compensation arising from breach and if the compensation contemplated is not by way of penalty or unreasonable, Court can award the same if it is genuine pre-estimate by the parties as the measure of reasonable compensation.",
+            "citation": "sc-2438a5933b0f5db1:p0077",
+            "document_id": "sc-2438a5933b0f5db1",
+            "passage_id": "sc-2438a5933b0f5db1::p0077",
+            "offset_start": 86818,
+            "offset_end": 88127,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+          },
+          {
+            "text": "But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          },
+          {
+            "text": "In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules.",
+            "citation": "sc-26aa2adfaf277f30:p0011",
+            "document_id": "sc-26aa2adfaf277f30",
+            "passage_id": "sc-26aa2adfaf277f30::p0011",
+            "offset_start": 11432,
+            "offset_end": 12774,
+            "pdf_page": null,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Maula Bux vs Union Of India (Uoi)"
+          }
+        ],
+        "opposing_evidence_included": true
+      }
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "court": null,
+        "decision_date_to": null,
+        "document_type": "statutory_extract"
+      },
+      "filter_diagnostics": {
+        "total_passages": 5109,
+        "eligible_passages": 26,
+        "eligible_with_missing_court_or_date_kept": 26,
+        "excluded_by_reason": {
+          "document_type_mismatch": 5083
+        }
+      },
+      "graph_off": {
+        "passage_recall@5": 1.0,
+        "passage_mrr@5": 1.0,
+        "passage_first_hit_rank": 1,
+        "passage_hits": 1,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0,
+        "doc_first_hit_rank": 1,
+        "top5_doc_ids": [
+          "statute-contract-extract"
+        ],
+        "top5_passage_ids": [
+          "statute-contract-extract::p0012",
+          "statute-contract-extract::p0003",
+          "statute-contract-extract::p0014",
+          "statute-contract-extract::p0013",
+          "statute-contract-extract::p0008"
+        ]
+      },
+      "graph_on": {
+        "passage_recall@5": 1.0,
+        "passage_mrr@5": 1.0,
+        "passage_first_hit_rank": 1,
+        "passage_hits": 1,
+        "passage_total_refs": 1,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0,
+        "doc_first_hit_rank": 1,
+        "top5_doc_ids": [
+          "statute-contract-extract"
+        ],
+        "top5_passage_ids": [
+          "statute-contract-extract::p0012",
+          "statute-contract-extract::p0003",
+          "statute-contract-extract::p0014",
+          "statute-contract-extract::p0013",
+          "statute-contract-extract::p0008"
+        ]
+      },
+      "delta_passage_mrr@5": 0.0,
+      "delta_doc_mrr@5": 0.0,
+      "delta_doc_recall@5": 0.0,
+      "examined_paths": [],
+      "blocked_attempts": [
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 35852,
+              "offset_end": 36263,
+              "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 35852,
+              "offset_end": 36263,
+              "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 35852,
+              "offset_end": 36263,
+              "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 35852,
+              "offset_end": 36263,
+              "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56131,
+              "offset_end": 56542,
+              "supporting_text": "lied the goods which would indicate that even at that stage, respondent was agreeable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "doc::statute-contract-extract <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s73)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s73",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 35852,
+              "offset_end": 36263,
+              "supporting_text": "act in which the public are interested.\"\n\n33. Section 74 occurs in Chapter 6 of the Indian Contract Act, 1872 which reads \"Of the consequences of breach of contract\". It is in fact sandwiched between Sections 73 and 75 which deal with compensation for loss or damage caused by breach of contract and compensation for damage which a party may sustain through non-fulfillment of a contract after such party rightf"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-796c056cd27c4167 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-796c056cd27c4167",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-796c056cd27c4167",
+              "offset_start": 2683,
+              "offset_end": 3088,
+              "supporting_text": "future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expressly p"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-2438a5933b0f5db1 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-2438a5933b0f5db1",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48367,
+              "offset_end": 48777,
+              "supporting_text": " which provides that on 'disputed claim', no interest would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by th"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-7e4e483983b04ca5 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-7e4e483983b04ca5",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 112,
+              "offset_end": 517,
+              "supporting_text": "CH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whether or not a"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-26aa2adfaf277f30 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-26aa2adfaf277f30",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2899,
+              "offset_end": 3309,
+              "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        },
+        {
+          "path_label": "law::contract_act::s74 <--mentioned_by-- doc::sc-a2ed0c333c005b26 (via law::contract_act::s74)",
+          "hops": [
+            {
+              "from": "doc::sc-a2ed0c333c005b26",
+              "relation": "mentions_section",
+              "to": "law::contract_act::s74",
+              "document_id": "sc-a2ed0c333c005b26",
+              "offset_start": 32897,
+              "offset_end": 33307,
+              "supporting_text": "herefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome return of Rupe"
+            }
+          ],
+          "blocked_reason": "document_type_mismatch"
+        }
+      ],
+      "added_passages": [],
+      "answer_graph_off": {
+        "sufficient_evidence": true,
+        "answer_text": "any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. [statute-contract-extract:p0003] Explanation.—In estimating the loss or damage arising from a breach of contract, the means which existed of remedying the inconvenience caused by the non-performance of the contract must be taken into account. [statute-contract-extract:p0003] Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested. (limiting/opposing context) [statute-contract-extract:p0013]",
+        "sentences": [
+          {
+            "text": "any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+            "citation": "statute-contract-extract:p0003",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0003",
+            "offset_start": 2218,
+            "offset_end": 3558,
+            "pdf_page": 29,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          },
+          {
+            "text": "Explanation.—In estimating the loss or damage arising from a breach of contract, the means which existed of remedying the inconvenience caused by the non-performance of the contract must be taken into account.",
+            "citation": "statute-contract-extract:p0003",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0003",
+            "offset_start": 2218,
+            "offset_end": 3558,
+            "pdf_page": 29,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          },
+          {
+            "text": "Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested.",
+            "citation": "statute-contract-extract:p0013",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0013",
+            "offset_start": 12612,
+            "offset_end": 14055,
+            "pdf_page": 31,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          }
+        ],
+        "opposing_evidence_included": true
+      },
+      "answer_graph_on": {
+        "sufficient_evidence": true,
+        "answer_text": "any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. [statute-contract-extract:p0003] Explanation.—In estimating the loss or damage arising from a breach of contract, the means which existed of remedying the inconvenience caused by the non-performance of the contract must be taken into account. [statute-contract-extract:p0003] Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested. (limiting/opposing context) [statute-contract-extract:p0013]",
+        "sentences": [
+          {
+            "text": "any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+            "citation": "statute-contract-extract:p0003",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0003",
+            "offset_start": 2218,
+            "offset_end": 3558,
+            "pdf_page": 29,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          },
+          {
+            "text": "Explanation.—In estimating the loss or damage arising from a breach of contract, the means which existed of remedying the inconvenience caused by the non-performance of the contract must be taken into account.",
+            "citation": "statute-contract-extract:p0003",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0003",
+            "offset_start": 2218,
+            "offset_end": 3558,
+            "pdf_page": 29,
+            "is_opposing": false,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          },
+          {
+            "text": "Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested.",
+            "citation": "statute-contract-extract:p0013",
+            "document_id": "statute-contract-extract",
+            "passage_id": "statute-contract-extract::p0013",
+            "offset_start": 12612,
+            "offset_end": 14055,
+            "pdf_page": 31,
+            "is_opposing": true,
+            "retrieval_source": "hybrid_rrf",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+          }
+        ],
+        "opposing_evidence_included": true
+      }
+    }
+  ],
+  "unsuccessful_attempt": {
+    "query_id": "Q01",
+    "type": "blocked_by_metadata_filter",
+    "detail": {
+      "path_label": "doc::sc-26aa2adfaf277f30 --mentions_section--> law::contract_act::s74 --defined_in_statute--> doc::statute-contract-extract",
+      "hops": [
+        {
+          "from": "doc::sc-26aa2adfaf277f30",
+          "relation": "mentions_section",
+          "to": "law::contract_act::s74",
+          "document_id": "sc-26aa2adfaf277f30",
+          "offset_start": 2899,
+          "offset_end": 3309,
+          "supporting_text": " were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effe"
+        },
+        {
+          "from": "law::contract_act::s74",
+          "relation": "defined_in_statute",
+          "to": "doc::statute-contract-extract",
+          "document_id": "statute-contract-extract",
+          "offset_start": 11960,
+          "offset_end": 12520,
+          "supporting_text": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanat"
+        }
+      ],
+      "blocked_reason": "missing_court"
+    },
+    "explanation": "Graph path reached a linked node, but the target document failed the query's metadata filter and was intentionally excluded rather than bypassing restrictions."
+  },
+  "missing_metadata_docs": [
+    {
+      "document_id": "statute-contract-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    },
+    {
+      "document_id": "statute-arbitration-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    },
+    {
+      "document_id": "statute-limitation-extract",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract"
+    }
+  ],
+  "ambiguous_mentions_sample": [
+    {
+      "document_id": "sc-796c056cd27c4167",
+      "mention": "s. 74",
+      "offset_start": 24867,
+      "offset_end": 24872,
+      "reason": "ambiguous_unqualified_s74_default_contract_act",
+      "resolved_to": "law::contract_act::s74"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "mention": "Section 73",
+      "offset_start": 33817,
+      "offset_end": 33827,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-7e4e483983b04ca5",
+      "mention": "s. 74",
+      "offset_start": 2935,
+      "offset_end": 2940,
+      "reason": "ambiguous_unqualified_s74_default_contract_act",
+      "resolved_to": "law::contract_act::s74"
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "s. 20",
+      "offset_start": 1933,
+      "offset_end": 1938,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "s. 20",
+      "offset_start": 3243,
+      "offset_end": 3248,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "mention": "section 20",
+      "offset_start": 5472,
+      "offset_end": 5482,
+      "reason": "ambiguous_missing_act_context",
+      "resolved_to": null
+    }
+  ],
+  "base_method_held_fixed": "hybrid"
+}

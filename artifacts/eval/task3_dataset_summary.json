@@ -1,0 +1,55 @@
+{
+  "total_rows": 63,
+  "positive_rows": 24,
+  "negative_rows": 39,
+  "distinct_questions": 14,
+  "train_questions": 10,
+  "val_questions": 4,
+  "train_rows": 43,
+  "val_rows": 20,
+  "distinct_case_families": [
+    "family-04bc7115a5805daf",
+    "family-1147a3407225da31",
+    "family-13fa51170921fcb7",
+    "family-24c10e53ca5af7af",
+    "family-3fb66a970bd0bedb",
+    "family-447313ed3f5100bf",
+    "family-4e655fc38bcb1296",
+    "family-55dae5f33de0f96d",
+    "family-702198830cce9d5d",
+    "family-afd8043f688b4e50",
+    "family-c571e9f6cbbf53eb",
+    "family-c81860873d9aa7cf",
+    "family-cd0652461d7c9736",
+    "family-efe5bbcaad291d87"
+  ],
+  "val_held_out_case_families": [
+    "family-c571e9f6cbbf53eb",
+    "family-c81860873d9aa7cf",
+    "family-cd0652461d7c9736",
+    "family-efe5bbcaad291d87"
+  ],
+  "leakage_guard_checks": [
+    "Excluded all public_eval, dev, and shared_public_reference documents",
+    "Excluded all document_ids and text_sha256 hashes from retrieval_reference_passages.jsonl",
+    "Scanned 55-char normalized sliding n-grams to block quoted reference text inside train judgments",
+    "Enforced whole-case-family isolation between Task 3 train and val splits"
+  ],
+  "checking_method": "Regex-mined from verified train-only judgments with hard negatives from distinct families, automated leakage guard, and manual spot-check inspection.",
+  "label_counts_by_question": {
+    "T3Q01": 4,
+    "T3Q02": 4,
+    "T3Q03": 5,
+    "T3Q04": 5,
+    "T3Q05": 5,
+    "T3Q06": 5,
+    "T3Q07": 5,
+    "T3Q08": 5,
+    "T3Q10": 4,
+    "T3Q11": 5,
+    "T3Q12": 4,
+    "T3Q13": 3,
+    "T3Q14": 5,
+    "T3Q15": 4
+  }
+}

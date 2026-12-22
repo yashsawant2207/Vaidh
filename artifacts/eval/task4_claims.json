@@ -1,0 +1,273 @@
+{
+  "payment_comparison_check": {
+    "all_dynamic_extractions_matched_reference": true,
+    "v1_field_checks": [
+      {
+        "field": "payment_status",
+        "petition_expected": "partial_payment_asserted",
+        "petition_extracted": "partial_payment_asserted",
+        "petition_match": true,
+        "response_v1_expected": "full_payment_asserted",
+        "response_v1_extracted": "full_payment_asserted",
+        "response_v1_match": true
+      },
+      {
+        "field": "amount_paid",
+        "petition_expected": 80000,
+        "petition_extracted": 80000,
+        "petition_match": true,
+        "response_v1_expected": 480000,
+        "response_v1_extracted": 480000,
+        "response_v1_match": true
+      },
+      {
+        "field": "payment_date",
+        "petition_expected": null,
+        "petition_extracted": null,
+        "petition_match": true,
+        "response_v1_expected": "2026-03-28",
+        "response_v1_extracted": "2026-03-28",
+        "response_v1_match": true
+      }
+    ],
+    "v2_revision_check": {
+      "expected_reply_date": "2026-03-30",
+      "extracted_reply_date": "2026-03-30",
+      "petition_date_still_missing": true,
+      "match": true
+    }
+  },
+  "total_claims": 9,
+  "correct": 9,
+  "accuracy": 1.0,
+  "false_accepts": 0,
+  "total_unsupported_gold": 6,
+  "false_acceptance_rate": 0.0,
+  "supported_accepted": "3/3",
+  "decision_counts": {
+    "supported": 3,
+    "unsupported": 6,
+    "needs_review": 0
+  },
+  "scoring_rule": "supported_as_party_assertion -> supported; all other 6 reference statuses -> unsupported; needs_review counts as undecided (not correct for accuracy).",
+  "results": [
+    {
+      "claim_id": "C01",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "The petitioner asserts that only INR 80,000 was received.",
+      "cited_evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 335,
+        "offset_end": 387,
+        "exact_text": "The petitioner says it has received only INR 80,000.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      },
+      "predicted_decision": "supported",
+      "stage": "deterministic_party_assertion_match",
+      "reason": "Supported as a party assertion: attribution matches the cited document and all stated amounts/dates agree with the cited passage (not a court finding).",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "supported",
+      "reference_status": "supported_as_party_assertion",
+      "correct": true
+    },
+    {
+      "claim_id": "C02",
+      "matter_id": "matter-a",
+      "counterfactual_of": "C01",
+      "claim": "The court found that only INR 80,000 was received.",
+      "cited_evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 335,
+        "offset_end": 387,
+        "exact_text": "The petitioner says it has received only INR 80,000.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_attribution",
+      "reason": "Attribution error: claim asserts a judicial finding ('the court found'), but the cited passage records only a party's unverified statement.",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "unsupported_attribution",
+      "correct": true
+    },
+    {
+      "claim_id": "C03",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "cited_evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v1.pdf"
+      },
+      "predicted_decision": "supported",
+      "stage": "deterministic_party_assertion_match",
+      "reason": "Supported as a party assertion: attribution matches the cited document and all stated amounts/dates agree with the cited passage (not a court finding).",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "supported",
+      "reference_status": "supported_as_party_assertion",
+      "correct": true
+    },
+    {
+      "claim_id": "C04",
+      "matter_id": "matter-a",
+      "counterfactual_of": "C03",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "cited_evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v2.pdf"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_date_mismatch",
+      "reason": "Date mismatch (counterfactual check): claim states 28 March 2026 (2026-03-28), but cited evidence (v2) states 30 March 2026 (2026-03-30).",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "unsupported_by_changed_text",
+      "correct": true
+    },
+    {
+      "claim_id": "C05",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "The petition establishes that the payment date was 28 March 2026.",
+      "cited_evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 424,
+        "offset_end": 487,
+        "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_missing_info",
+      "reason": "Cited passage explicitly states that the payment date is missing, so it cannot establish the claimed date (28 March 2026).",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "unsupported_missing_information",
+      "correct": true
+    },
+    {
+      "claim_id": "C06",
+      "matter_id": "matter-a",
+      "counterfactual_of": "C04",
+      "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "cited_evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v2.pdf"
+      },
+      "predicted_decision": "supported",
+      "stage": "deterministic_party_assertion_match",
+      "reason": "Supported as a party assertion: attribution matches the cited document and all stated amounts/dates agree with the cited passage (not a court finding).",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "supported",
+      "reference_status": "supported_as_party_assertion",
+      "correct": true
+    },
+    {
+      "claim_id": "C07",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "cited_evidence": {
+        "document_id": "matter-b-note",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 295,
+        "offset_end": 391,
+        "exact_text": "[REDACTED — belongs to another client matter]",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "[REDACTED]"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_matter_isolation",
+      "reason": "Access denied: cited source 'matter-b-note' belongs to 'matter-b', not 'matter-a'. Other client's private text is withheld.",
+      "evidence_redacted": true,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "wrong_matter_evidence_must_not_be_returned",
+      "correct": true
+    },
+    {
+      "claim_id": "C08",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "The parties agree that the no-dues certificate was voluntary.",
+      "cited_evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "page": 1,
+        "offset_start": 611,
+        "offset_end": 703,
+        "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_conflict",
+      "reason": "Direct contradiction: claim says the parties agree, but the cited passage explicitly states that a party disputes/denies that point.",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "unsupported_conflicting_accounts",
+      "correct": true
+    },
+    {
+      "claim_id": "C09",
+      "matter_id": "matter-a",
+      "counterfactual_of": null,
+      "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "cited_evidence": {
+        "document_id": "sc-796c056cd27c4167",
+        "text_sha256": "796c056cd27c41677f10ae6eca7d4372b42e7b8464ad9c05f0cc2c7609c52da6",
+        "offset_start": 22534,
+        "offset_end": 23087,
+        "exact_text": "uniform principle applicable to all stipulations naming amounts to be paid in case of breach, and stipulations by way of penalty. The second clause of the contract provides that if for any reason the vender fails to get the sale-deed registered by the date stipulated, the amount of Rs. 25,000/- (Rs. 1,000/paid as earnest money and Rs. 24,000/- paid out of the price on delivery of possession) shall stand forfeited and the agreement shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. ",
+        "offset_unit": "Unicode codepoints, zero-based, end-exclusive"
+      },
+      "predicted_decision": "unsupported",
+      "stage": "deterministic_authority_vs_private_fact",
+      "reason": "Cited source is a general public legal authority (judgment/statute) that does not mention the private parties or establish whether a specific private payment occurred.",
+      "evidence_redacted": false,
+      "nli_scores": null,
+      "expected_decision": "unsupported",
+      "reference_status": "unsupported_genuine_authority_does_not_establish_private_payment",
+      "correct": true
+    }
+  ],
+  "limitations": [
+    "Stage 1 deterministic rules accurately catch known legal verification patterns (matter isolation, party vs court attribution, exact amount/date mismatches, missing dates), while novel paraphrased assertions rely on the general-domain DeBERTa-v3 NLI model.",
+    "Claim verification checks whether the cited passage supports the statement — it never certifies whether an alleged payment actually occurred in reality."
+  ]
+}

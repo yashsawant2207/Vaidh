@@ -1,0 +1,94 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "method_reference": "Nogueira & Cho (2019), Passage Re-ranking with BERT (arXiv:1901.04085); Sentence-Transformers Cross-Encoder.",
+  "single_variable_ablation": {
+    "variable_changed": "training_objective_loss",
+    "config_a": "BCEWithLogitsLoss (pointwise binary cross-entropy)",
+    "config_b": "MarginRankingLoss (pairwise margin=1.0 over (pos, neg) pairs)",
+    "held_fixed": [
+      "base_model",
+      "dataset_rows",
+      "seed=42",
+      "learning_rate=2e-5",
+      "max_length=384"
+    ]
+  },
+  "validation_results": {
+    "config_a": {
+      "config_name": "config_a",
+      "loss_type": "bce",
+      "epochs_run": 4,
+      "best_epoch": 1,
+      "best_val_mrr@5": 0.8125,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 2.0771,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.0706,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.9935,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5538,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        }
+      ]
+    },
+    "config_b": {
+      "config_name": "config_b",
+      "loss_type": "margin",
+      "epochs_run": 4,
+      "best_epoch": 1,
+      "best_val_mrr@5": 0.8125,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0377,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5517,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3359,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1503,
+          "val_mrr@5": 0.8125,
+          "val_recall@5": 1.0,
+          "val_questions": 4
+        }
+      ]
+    }
+  },
+  "selected_config": "config_a",
+  "selection_criterion": "Held-out whole-family validation MRR@5 (never public eval scores)."
+}
